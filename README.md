@@ -1,7 +1,6 @@
 # 基于物理特性的浅水小型AUV设计与优化
 **Design and Optimization of Shallow-Water Small AUV Based on Physical Characteristics**
-
-> 项目负责人：李昊喆  
+ 
 > 项目周期：2025.11 – 至今  
 > 代码状态：🟡 核心代码与算法库拟于近期上传，敬请关注。
 
